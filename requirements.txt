@@ -1,0 +1,11 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers
+datasets
+librosa
+soundfile
+streamlit
+pyyaml
+numpy
+scikit-learn
+tqdm

@@ -1,0 +1,33 @@
+/* Restaurant Theme: Deep Maroon & Cream */
+.stApp {
+    background-color: #FFF8F0; /* Cream */
+}
+h1, h2, h3 {
+    color: #5D1919 !important; /* Maroon */
+    font-family: 'Helvetica Neue', sans-serif;
+}
+.stButton>button {
+    background-color: #5D1919;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 24px;
+    font-weight: bold;
+}
+.stButton>button:hover {
+    background-color: #802222;
+    color: white;
+}
+.menu-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    border-left: 5px solid #5D1919;
+}
+.price-tag {
+    color: #2E8B57;
+    font-weight: bold;
+    font-size: 1.2em;
+}
