@@ -2,6 +2,8 @@
 
 AccentMenu is an end-to-end Machine Learning application that bridges the gap between speech signal processing and personalized user experience. By listening to a customer's voice, the system detects their Indian English accent (L1) and dynamically generates a personalized restaurant menu rooted in their cultural cuisine.
 
+******DEPLOY LINK: https://accentmenu.streamlit.app/ ****
+******GitHub Repository: https://github.com/Shreehitha21/accent_menu/tree/master ****
 🚀 Features
 
 Real-time Accent Detection: Uses a microphone input to capture speech instantly.
